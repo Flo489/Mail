@@ -3,11 +3,11 @@
   "appointment_booked": false,
   "appointment_details": null,
   "scheduled_start_at": "2026-11-21T16:55:54.458867+01:00",
-  "last_email_sent_at": "2026-11-29T19:12:50.107080+01:00",
+  "last_email_sent_at": "2026-12-01T12:08:34.031573+01:00",
   "last_email_received_at": null,
-  "last_sent_message_id": "<179597596721.2264.596076970214176396@gmail.com>",
+  "last_sent_message_id": "<179612331309.2287.16072006570735568921@gmail.com>",
   "last_seen_imap_uid": "25607",
-  "reminder_count": 6,
+  "reminder_count": 7,
   "conversation_history": [
     {
       "role": "user",
@@ -56,9 +56,16 @@
       "subject": "Re: Rendez-vous dentiste pour Florent",
       "content": "Coucou maman ! \n\nC'est encore moi et mon interminable feuilleton du dentiste, haha ! Promis, c'est vraiment juste pour un petit contrôle et un coup de polissage sur mes incisives, rien de bien méchant. \n\nDis-moi juste si tu as pu jeter un œil pour mon rendez-vous ou si je m'en occupe directement de mon côté ? Ne te mets surtout pas la pression, c'est juste pour ne pas oublier.\n\nDes bisous,\nFlorent",
       "recipient_role": "mother"
+    },
+    {
+      "role": "user",
+      "timestamp": "2026-12-01T12:08:34.031573+01:00",
+      "subject": "Re: Rendez-vous dentiste pour Florent",
+      "content": "Coucou maman,\n\nC'est encore moi avec mon éternelle petite histoire de dentiste, haha ! \n\nUne semaine de plus est passée, alors je me permets une toute petite relance en douceur pour mon fameux rendez-vous de contrôle pour mes incisives. Rien d'urgent ni de grave, tu le sais, c'est juste pour un petit coup de propre sur ces petites traces superficielles quand tu auras un moment.\n\nPromis, une fois que c'est calé, je te laisse tranquille avec ça ! \n\nPrends bien soin de toi, je t'embrasse fort,\n\nFlorent",
+      "recipient_role": "mother"
     }
   ],
   "last_sent_message_ids": {
-    "mother": "<179597596721.2264.596076970214176396@gmail.com>"
+    "mother": "<179612331309.2287.16072006570735568921@gmail.com>"
   }
 }
