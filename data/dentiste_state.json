@@ -3,11 +3,11 @@
   "appointment_booked": false,
   "appointment_details": null,
   "scheduled_start_at": "2026-11-21T16:55:54.458867+01:00",
-  "last_email_sent_at": "2026-12-06T12:42:32.823591+01:00",
+  "last_email_sent_at": "2026-12-08T11:49:28.860621+01:00",
   "last_email_received_at": null,
-  "last_sent_message_id": "<179655734980.2269.7545131557616452185@gmail.com>",
+  "last_sent_message_id": "<179672696605.2428.10033852213401134076@gmail.com>",
   "last_seen_imap_uid": "25607",
-  "reminder_count": 10,
+  "reminder_count": 11,
   "conversation_history": [
     {
       "role": "user",
@@ -84,9 +84,16 @@
       "subject": "Re: Rendez-vous dentiste pour Florent",
       "content": "Coucou maman, c'est encore moi et mon histoire de dentiste haha ! Promis, dès que le rendez-vous est pris pour mes petites incisives, je te laisse tranquille avec ça. Ne te mets pas la pression, c'est vraiment juste pour un petit polissage de contrôle quand tu auras deux minutes. \n\nGros bisous,\nFlorent",
       "recipient_role": "mother"
+    },
+    {
+      "role": "user",
+      "timestamp": "2026-12-08T11:49:28.860621+01:00",
+      "subject": "Re: Rendez-vous dentiste pour Florent",
+      "content": "Coucou maman, c'est encore moi et mon histoire de dentiste haha ! \n\nPromis, dès que le rendez-vous pour moi est pris (juste pour faire un petit check et polir ces petites traces sur mes incisives, rien de grave du tout !), je te laisse tranquille avec ça. Je sais que tu as un emploi du temps de ministre, ne t'en fais pas. Prends juste le temps d'y penser quand tu pourras.\n\nPasse une belle journée, je t'embrasse fort !\n\nFlorent",
+      "recipient_role": "mother"
     }
   ],
   "last_sent_message_ids": {
-    "mother": "<179655734980.2269.7545131557616452185@gmail.com>"
+    "mother": "<179672696605.2428.10033852213401134076@gmail.com>"
   }
 }
