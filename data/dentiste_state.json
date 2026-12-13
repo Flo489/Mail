@@ -3,11 +3,11 @@
   "appointment_booked": false,
   "appointment_details": null,
   "scheduled_start_at": "2026-11-21T16:55:54.458867+01:00",
-  "last_email_sent_at": "2026-12-12T11:46:13.735598+01:00",
+  "last_email_sent_at": "2026-12-13T17:33:56.498685+01:00",
   "last_email_received_at": null,
-  "last_sent_message_id": "<179707237256.2299.16015000240749351113@gmail.com>",
+  "last_sent_message_id": "<179717963324.2267.2537281322546264145@gmail.com>",
   "last_seen_imap_uid": "25607",
-  "reminder_count": 13,
+  "reminder_count": 14,
   "conversation_history": [
     {
       "role": "user",
@@ -105,9 +105,16 @@
       "subject": "Re: Rendez-vous dentiste pour Florent",
       "content": "Coucou maman, c'est encore moi et mon histoire de dentiste haha ! Bon, promis, c'est la dernière fois que je t'embête avec ça, et dès que ce fameux rendez-vous pour mes incisives sera pris, je te laisse tranquille (enfin, pour les dents !). \n\nNe t'mets aucune pression, c'est vraiment juste pour un petit contrôle et un polissage rapide des petites traces superficielles, rien d'urgent. Quand tu auras 5 minutes entre deux trucs, dis-moi si tu as pu regarder. \n\nJe t'embrasse fort,\nFlorent",
       "recipient_role": "mother"
+    },
+    {
+      "role": "user",
+      "timestamp": "2026-12-13T17:33:56.498685+01:00",
+      "subject": "Re: Rendez-vous dentiste pour Florent",
+      "content": "Coucou maman, c'est encore moi et mon interminable saga du dentiste haha ! \n\nPromis, c'est la quatorzième et dernière fois que je t'embête avec ça, dès que mon petit rendez-vous de contrôle pour polir ces petites traces sur mes incisives sera pris, je te laisse officiellement tranquille ! \n\nNe t'en fais vraiment pas, ce n'est absolument urgent ni grave, c'est juste pour faire un petit check-up quand tu auras deux minutes. Prends ton temps, c'était juste un petit rappel en passant.\n\nJe t'embrasse fort,\n\nFlorent",
+      "recipient_role": "mother"
     }
   ],
   "last_sent_message_ids": {
-    "mother": "<179707237256.2299.16015000240749351113@gmail.com>"
+    "mother": "<179717963324.2267.2537281322546264145@gmail.com>"
   }
 }
