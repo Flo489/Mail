@@ -3,11 +3,11 @@
   "appointment_booked": false,
   "appointment_details": null,
   "scheduled_start_at": "2026-11-21T16:55:54.458867+01:00",
-  "last_email_sent_at": "2026-12-16T11:09:32.932011+01:00",
+  "last_email_sent_at": "2026-12-17T15:40:27.204140+01:00",
   "last_email_received_at": null,
-  "last_sent_message_id": "<179741577167.2201.7324193276888801523@gmail.com>",
+  "last_sent_message_id": "<179751842624.2335.2479542874353788912@gmail.com>",
   "last_seen_imap_uid": "25607",
-  "reminder_count": 15,
+  "reminder_count": 16,
   "conversation_history": [
     {
       "role": "user",
@@ -119,9 +119,16 @@
       "subject": "Re: Rendez-vous dentiste pour Florent",
       "content": "Coucou maman, c'est encore moi et mon histoire de dentiste haha ! Promis, c'est la relance numéro 15 (ou presque !) mais je sais que tu as l'agenda bien rempli. Juste un petit rappel pour ne pas oublier de me caler ce petit créneau de contrôle et polissage pour mes incisives. Rien d'urgent ni de grave, c'est juste pour faire un petit check-up. \n\nDis-moi si tu as besoin que je m'en charge directement, mais je sais que tu gères ça tellement bien. \n\nDes gros bisous,\nFlorent",
       "recipient_role": "mother"
+    },
+    {
+      "role": "user",
+      "timestamp": "2026-12-17T15:40:27.204140+01:00",
+      "subject": "Re: Rendez-vous dentiste pour Florent",
+      "content": "Coucou maman, c'est encore moi et mon histoire de dentiste haha ! Promis, dès que le rendez-vous est pris et que mes petites incisives auront eu leur petit polissage de contrôle, je te laisse tranquille avec ça ! Ne t'en fais pas, ce n'est vraiment urgent ni grave, c'est juste pour le faire avant que les traces ne s'installent. Prends ton temps, c'était juste un petit rappel en passant. \n\nGros bisous,\n\nFlorent",
+      "recipient_role": "mother"
     }
   ],
   "last_sent_message_ids": {
-    "mother": "<179741577167.2201.7324193276888801523@gmail.com>"
+    "mother": "<179751842624.2335.2479542874353788912@gmail.com>"
   }
 }
