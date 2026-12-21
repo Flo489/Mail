@@ -1,12 +1,12 @@
 {
-  "status": "ACTIVE",
-  "appointment_booked": false,
-  "appointment_details": null,
+  "status": "COMPLETED",
+  "appointment_booked": true,
+  "appointment_details": "Ok c'est fait. J'ai pris rdv\r\n\r\nLe lun. 21 déc. 2026, 10:48, Florent <florentsauvage.contact@gmail.com> a\r\nécrit :",
   "scheduled_start_at": "2026-11-21T16:55:54.458867+01:00",
   "last_email_sent_at": "2026-12-21T10:48:12.891715+01:00",
-  "last_email_received_at": null,
+  "last_email_received_at": "2026-12-21T16:07:55+01:00",
   "last_sent_message_id": "<179784648977.2191.13257179210056517262@gmail.com>",
-  "last_seen_imap_uid": "25607",
+  "last_seen_imap_uid": "25953",
   "reminder_count": 19,
   "conversation_history": [
     {
@@ -147,6 +147,11 @@
       "subject": "Re: Rendez-vous dentiste pour Florent",
       "content": "Coucou maman, c'est encore moi et mon interminable saga du dentiste haha ! \n\nAprès 19 épisodes et près de 20 jours d'attente, mes petites incisives commencent à se demander si elles ne vont pas finir par briller toutes seules dans le noir. \n\nNe t'en fais surtout pas, c'est vraiment juste pour planifier un petit créneau pour moi afin de vérifier et polir ces petites traces superficielles, rien d'urgent ni de grave. Promis, dès que le rendez-vous pour mon petit contrôle est pris, je te laisse tranquille avec ça !\n\nPrends ton temps, des gros bisous,\n\nFlorent",
       "recipient_role": "mother"
+    },
+    {
+      "role": "mother",
+      "timestamp": "2026-12-21T16:07:55+01:00",
+      "content": "Ok c'est fait. J'ai pris rdv\r\n\r\nLe lun. 21 déc. 2026, 10:48, Florent <florentsauvage.contact@gmail.com> a\r\nécrit :"
     }
   ],
   "last_sent_message_ids": {
