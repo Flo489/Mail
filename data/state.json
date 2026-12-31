@@ -1,58 +1,13 @@
 {
-  "status": "COMPLETED",
-  "appointment_booked": true,
-  "appointment_details": {
-    "date": "2 décembre 2026",
-    "time": null,
-    "location": null
-  },
-  "scheduled_start_at": "2026-11-12T16:44:21.328646+01:00",
-  "last_email_sent_at": "2026-11-18T20:00:17.778943+01:00",
-  "last_email_received_at": "2026-11-18T20:27:30+01:00",
-  "last_sent_message_id": "<179502841629.2290.1059850975728058250@gmail.com>",
-  "last_seen_imap_uid": "25569",
-  "reminder_count": 5,
-  "conversation_history": [
-    {
-      "role": "user",
-      "timestamp": "2026-11-12T16:44:27.999526+01:00",
-      "subject": "Rendez-vous dermatologue pour Florent",
-      "content": "Coucou Maman, \n\nJ'espère que tu vas bien. Dis, je me rends compte que je devrais aller faire un petit contrôle chez le dermatologue, mais je suis un peu perdu pour trouver quelqu'un. Est-ce que tu penses que tu pourrais m'en prendre un à l'occasion ? N'importe lequel me conviendra, celui de ton choix ira très bien. \n\nNe pressé pas trop non plus, hein ! \n\nPasse une belle journée, je t'embrasse fort,\n\nFlorent"
-    },
-    {
-      "role": "user",
-      "timestamp": "2026-11-13T19:47:41.661165+01:00",
-      "subject": "Re: Rendez-vous dermatologue pour Florent",
-      "content": "Coucou maman, juste un petit mot pour savoir si tu as pu regarder pour le dermato... Prends ton temps, c'est juste pour ne pas que tu zappes ! \nDes gros bisous,\nFlorent"
-    },
-    {
-      "role": "user",
-      "timestamp": "2026-11-14T19:50:06.553023+01:00",
-      "subject": "Re: Rendez-vous dermatologue pour Florent",
-      "content": "Coucou maman, petit mémo pour le dermato si tu as deux minutes dans ta journée... Je sais que tu as un emploi du temps bien chargé en ce moment ! Prends le temps de regarder ça quand tu seras tranquille, gros bisous.\n\nFlorent"
-    },
-    {
-      "role": "user",
-      "timestamp": "2026-11-16T09:32:01.618692+01:00",
-      "subject": "Re: Rendez-vous dermatologue pour Florent",
-      "content": "Coucou maman, c'est encore moi et mon dermato haha ! Promis, dès que c'est calé, je te laisse tranquille avec ça, mais je ne voudrais pas que tu zappes. Fais-moi signe dès que tu as une date. \n\nJe t'embrasse fort,\nFlorent"
-    },
-    {
-      "role": "user",
-      "timestamp": "2026-11-17T12:02:17.822285+01:00",
-      "subject": "Re: Rendez-vous dermatologue pour Florent",
-      "content": "Coucou maman, \n\nC'est encore ton fils préféré et sa saga du dermatologue (épisode 4, le retour !). \n\nNe t'en fais pas, je sais que tu es occupée, mais j'insiste juste un tout petit peu parce que je tiens à ce que tu t'occupes de toi. Promis, dès que le rendez-vous est pris, je ne t'embête plus avec ça !\n\nDis-moi juste si tu as besoin d'aide pour le prendre en ligne.\n\nDes gros bisous,\n\nFlorent"
-    },
-    {
-      "role": "user",
-      "timestamp": "2026-11-18T20:00:17.778943+01:00",
-      "subject": "Re: Rendez-vous dermatologue pour Florent",
-      "content": "Coucou maman,\n\nC'est encore ton fils préféré et son fameux dermato, épisode 5 ! 😄 \n\nJe sais que tu as toujours mille choses à faire, mais je ne lâche rien parce que je tiens à toi. Promis, dès que tu m'ann"
-    },
-    {
-      "role": "mother",
-      "timestamp": "2026-11-18T20:27:30+01:00",
-      "content": "Bonjour mon minou préféré\r\nC'est bon je t'ai pris un rdv le 2 décembre. Bisous\r\n\r\nLe mer. 18 nov. 2026, 20:00, Florent <florentsauvage.contact@gmail.com> a\r\nécrit :"
-    }
-  ]
+  "status": "ACTIVE",
+  "appointment_booked": false,
+  "appointment_details": null,
+  "scheduled_start_at": null,
+  "last_email_sent_at": null,
+  "last_email_received_at": null,
+  "last_sent_message_id": null,
+  "last_sent_message_ids": {},
+  "last_seen_imap_uid": null,
+  "reminder_count": 0,
+  "conversation_history": []
 }
